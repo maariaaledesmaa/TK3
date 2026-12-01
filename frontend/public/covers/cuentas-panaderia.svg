@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+<rect width="480" height="300" fill="#FDEBD3"/>
+<rect x="0" y="220" width="480" height="80" fill="#D9A56C"/><rect x="0" y="212" width="480" height="12" fill="#C28A50"/>
+<rect x="150" y="40" width="180" height="120" rx="14" fill="#FFFAF0" stroke="#F2CC8F" stroke-width="5" stroke-dasharray="10 8"/>
+<text x="240" y="115" font-size="52" font-weight="800" font-family="sans-serif" text-anchor="middle" fill="#4A3728">3 + 4</text>
+<ellipse cx="90" cy="190" rx="60" ry="22" fill="#E2A15F"/><ellipse cx="90" cy="180" rx="52" ry="18" fill="#F0B678"/>
+<g fill="#F4C98F" stroke="#C98B4A" stroke-width="3"><ellipse cx="390" cy="185" rx="52" ry="20"/></g>
+<g stroke="#C98B4A" stroke-width="3"><path d="M360 178l12 14M385 175l12 16M410 177l12 14"/></g>
+<g><rect x="70" y="245" width="60" height="36" rx="12" fill="#fff"/><text x="100" y="272" font-size="24" font-weight="800" font-family="sans-serif" text-anchor="middle" fill="#4A3728">7</text>
+<rect x="210" y="245" width="60" height="36" rx="12" fill="#fff"/><text x="240" y="272" font-size="24" font-weight="800" font-family="sans-serif" text-anchor="middle" fill="#4A3728">9</text>
+<rect x="350" y="245" width="60" height="36" rx="12" fill="#fff"/><text x="380" y="272" font-size="24" font-weight="800" font-family="sans-serif" text-anchor="middle" fill="#4A3728">6</text></g>
+</svg>

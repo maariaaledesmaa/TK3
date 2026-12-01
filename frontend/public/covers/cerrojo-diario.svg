@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E3C8"/><stop offset="1" stop-color="#EBC9A0"/></linearGradient>
+<linearGradient id="book" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9604A"/><stop offset="1" stop-color="#E0836B"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6DA7A"/><stop offset="1" stop-color="#C9A227"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#FFE9A0" stop-opacity=".9"/><stop offset="1" stop-color="#FFE9A0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="480" height="300" fill="url(#bg)"/>
+<circle cx="240" cy="150" r="140" fill="url(#glow)"/>
+<ellipse cx="240" cy="270" rx="170" ry="16" fill="#8C5E34" opacity=".2"/>
+<rect x="110" y="40" width="260" height="226" rx="16" fill="#F7EFE0"/>
+<rect x="100" y="34" width="260" height="226" rx="18" fill="url(#book)"/>
+<rect x="100" y="34" width="26" height="226" rx="12" fill="#A94E3A"/>
+<g stroke="#F6DA7A" stroke-width="3" fill="none" opacity=".8"><rect x="140" y="52" width="204" height="190" rx="10"/><path d="M150 62 q10 0 10 10M334 62 q-10 0 -10 10M150 232 q10 0 10 -10M334 232 q-10 0 -10 -10"/></g>
+<!-- dial -->
+<circle cx="242" cy="140" r="64" fill="#FFF8EE" stroke="#D8B77F" stroke-width="5"/>
+<circle cx="242" cy="140" r="50" fill="none" stroke="#EFDDBB" stroke-width="10"/>
+<path d="M242 90 A50 50 0 0 1 285 115" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+<g stroke="#B88A55" stroke-width="2" stroke-linecap="round"><path d="M242 78v6M242 196v-6M180 140h6M304 140h-6M198 96l4 4M286 96l-4 4M198 184l4-4M286 184l-4-4"/></g>
+<path d="M242 140 L270 100" stroke="#C8614A" stroke-width="4" stroke-linecap="round"/>
+<circle cx="271" cy="99" r="8" fill="#E07A5F" stroke="#fff" stroke-width="2"/><circle cx="271" cy="99" r="16" fill="#FFE9A0" opacity=".5"/>
+<circle cx="242" cy="140" r="8" fill="#B88A55"/>
+<!-- padlock -->
+<g transform="translate(272 188)"><path d="M10 26 V14 a22 22 0 0 1 44 0 V26" fill="none" stroke="#B8B2A8" stroke-width="9" stroke-linecap="round"/>
+<rect x="0" y="24" width="64" height="48" rx="12" fill="url(#gold)" stroke="#B08A1E" stroke-width="3"/><circle cx="32" cy="46" r="7" fill="#7A5A12"/><rect x="29" y="48" width="6" height="14" rx="3" fill="#7A5A12"/>
+<path d="M10 34 H54" stroke="#fff" stroke-width="3" opacity=".5" stroke-linecap="round"/></g>
+<!-- page edge & ribbon -->
+<path d="M180 260 v34 l10 -8 l10 8 v-34z" fill="#81B29A"/>
+<g fill="#FFE9A0"><path d="M60 70 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/><path d="M410 210 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/><path d="M400 80 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/></g>
+</svg>

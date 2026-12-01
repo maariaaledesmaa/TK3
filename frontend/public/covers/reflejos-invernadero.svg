@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFEAF2"/><stop offset="1" stop-color="#F6F0D0"/></linearGradient>
+<radialGradient id="sun"><stop offset="0" stop-color="#FFF1A8"/><stop offset="1" stop-color="#FFF1A8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="480" height="300" fill="url(#sky)"/>
+<circle cx="410" cy="50" r="70" fill="url(#sun)"/><circle cx="410" cy="50" r="24" fill="#FFE27A"/>
+<!-- greenhouse -->
+<path d="M50 230 V120 L240 30 L430 120 V230Z" fill="#E9F6F4" fill-opacity=".75" stroke="#7FB29C" stroke-width="6" stroke-linejoin="round"/>
+<g stroke="#7FB29C" stroke-width="4" fill="none"><path d="M240 30V230M145 75V230M335 75V230M50 120H430"/></g>
+<path d="M70 200 L130 150 M170 220 L230 160" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".5"/>
+<rect x="0" y="228" width="480" height="72" fill="#C99A62"/><rect x="0" y="228" width="480" height="10" fill="#B47F45"/>
+<!-- shelf pots -->
+<g>
+<g transform="translate(80 170)"><path d="M0 0H50L44 48H6Z" fill="#E07A5F"/><rect x="-3" y="-4" width="56" height="10" rx="4" fill="#C8614A"/><path d="M25 -4 V-36" stroke="#5E9C5B" stroke-width="4"/><path d="M25 -20 q-20 -4 -22 -22 q18 0 22 22z M25 -26 q20 -2 24 -20 q-20 0 -24 20z" fill="#7FB070"/></g>
+<g transform="translate(215 170)"><path d="M0 0H50L44 48H6Z" fill="#F2A65A"/><rect x="-3" y="-4" width="56" height="10" rx="4" fill="#D98A3F"/><path d="M25 -4 V-26" stroke="#5E9C5B" stroke-width="4"/><circle cx="25" cy="-36" r="12" fill="#F7C5D0"/><circle cx="25" cy="-36" r="5" fill="#FFE27A"/></g>
+<g transform="translate(350 170)"><path d="M0 0H50L44 48H6Z" fill="#E07A5F"/><rect x="-3" y="-4" width="56" height="10" rx="4" fill="#C8614A"/><path d="M25 -4 V-30" stroke="#5E9C5B" stroke-width="4"/><path d="M25 -30 q-18 -2 -20 -20 q18 0 20 20z M25 -30 q18 -2 20 -20 q-18 0 -20 20z" fill="#9BCB85"/></g>
+</g>
+<!-- signs -->
+<g transform="translate(150 230)"><rect x="0" y="0" width="64" height="46" rx="10" fill="#FFF8EE" stroke="#81B29A" stroke-width="4"/><path d="M12 24 q10 -16 20 0 q10 -16 20 0" fill="none" stroke="#6BA368" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="36" r="4" fill="#6BA368"/></g>
+<g transform="translate(266 230)"><rect x="0" y="0" width="64" height="46" rx="10" fill="#FFF8EE" stroke="#D98A63" stroke-width="4"/><ellipse cx="32" cy="24" rx="16" ry="8" fill="#B6845A"/><circle cx="46" cy="22" r="3" fill="#4A3A32"/><path d="M18 14 l-4 -6 M26 12 l-2 -7" stroke="#4A3A32" stroke-width="2" stroke-linecap="round"/></g>
+<g transform="translate(40 232)"><path d="M0 40 V10 M0 14 q-10 -4 -10 -14 q10 0 10 14z M0 22 q10 -4 10 -14 q-10 0 -10 14z" stroke="#5E9C5B" stroke-width="3" fill="#9BCB85"/></g>
+</svg>
